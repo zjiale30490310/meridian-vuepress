@@ -1,0 +1,17 @@
+{
+  "name": "meridian-enrolment",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Single-page course enrolment site for Meridian Language Academy, built with VuePress 2",
+  "scripts": {
+    "docs:dev": "vuepress dev docs",
+    "docs:build": "vuepress build docs",
+    "docs:clean": "vuepress build docs --clean-cache --clean-temp"
+  },
+  "devDependencies": {
+    "@vuepress/bundler-vite": "2.0.0-rc.33",
+    "vue": "^3.5.46",
+    "vuepress": "2.0.0-rc.33"
+  }
+}
